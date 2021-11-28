@@ -1,1 +1,5 @@
 ## Encapsulation
+
+> Definition : 
+
+> Source : 
