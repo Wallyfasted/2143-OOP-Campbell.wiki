@@ -1,11 +1,9 @@
-## Static
-
-### Static Variables
+## Static Variables
 > Definition : 
 
 > Source : 
 
-### Static Members
+## Static Members
 > Definition : 
 
 > Source : 
