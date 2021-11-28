@@ -4,13 +4,13 @@
 
 > 4 Major Methods :
 
- **1. Simple**
+ 1. Simple
 
- **2. Multiple**
+ 2. Multiple
 
- **3. Multilevel**
+ 3. Multilevel
 
- **4. Hierarchal**
+ 4. Hierarchal
 
 
 > Source : https://www.geeksforgeeks.org/inheritance-in-c/?ref=gcse
