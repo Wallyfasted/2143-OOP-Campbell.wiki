@@ -1,6 +1,6 @@
 ## Public 
 
-> Definition : Access modifier that allows class members to be accessible anywhere in the program.
+> Definition : Access modifier that allows class members under it to be accessible anywhere in the program.
 
 ## Private 
 
@@ -8,6 +8,6 @@
 
 ## Protected
 
-> Definition : Access modifier that allows access of class members in derived classes, while restricting their access with other non-derived classes, only allowing friend classes access.
+> Definition : Access modifier that allows access of class members under it in derived classes, while restricting their access with other non-derived classes, only allowing friend classes access.
 
 > Source : https://www.geeksforgeeks.org/access-modifiers-in-c/?ref=gcse
