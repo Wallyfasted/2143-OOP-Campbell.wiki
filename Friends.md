@@ -3,7 +3,7 @@
 > Definition : **Friend** is a access modifier that allows one class or method to access the private and protected data members of another class. Only the **friend** class/method can access the privates of the other class. This means that the other class cannot access the private data members of the **friend** class. The **friend** keyword also cannot be applied when inheritance is needed. 
 
 > Example Code : 
-> > Class Friend Example
+> > **Class Friend** Example
 ```
 #include <iostream>
 class A {
@@ -39,7 +39,7 @@ Output:
 
 A::a=0;
 ```
-> > Friend Function Example
+> > **Friend Function** Example
 ```
 #include <iostream>
  
