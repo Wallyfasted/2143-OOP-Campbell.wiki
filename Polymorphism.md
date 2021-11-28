@@ -20,7 +20,8 @@
 
 > Definition : When a derived class has a different method definition than what is found is the base class. This means that the base function is overridden.
 
-> > ```
+> > 
+```
 #include <bits/stdc++.h>
 using namespace std;
   
