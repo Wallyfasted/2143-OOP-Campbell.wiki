@@ -1,5 +1,4 @@
-## Polymorphism
+#### Polymorphism
 
-> Definition : 
+> Definition : "The ability to have many forms" 
 
-> Source : 
