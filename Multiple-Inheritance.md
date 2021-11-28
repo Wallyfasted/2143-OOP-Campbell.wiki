@@ -1,3 +1,5 @@
 ## Multiple Inheritance
 
--
+> Definition : 
+
+> Source : 
