@@ -1,5 +1,7 @@
 ## Multiple Inheritance
 
-> Definition : 
+> Definition : A type of inheritance where the derived class shares two or more base classes.
 
-> Source : 
+> ![](https://media.geeksforgeeks.org/wp-content/uploads/20191222084630/multipleinh.png)
+
+> Source : https://media.geeksforgeeks.org/wp-content/uploads/20191222084630/multipleinh.png
