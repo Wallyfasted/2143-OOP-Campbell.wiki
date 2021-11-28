@@ -4,12 +4,20 @@
 >> Car has wheels
 
 > Example Code: 
+```
+// C++ program to implement a
+// composite class
 using namespace std;
-#include <iostream> 
+#include <iostream>
+ 
+// Class with a private parameter
+// and the getters and setters
 class One {
+ 
     // Private parameter
 private:
     int num;
+ 
     // Public setter and getter
 public:
     void set(int i)
@@ -21,7 +29,10 @@ public:
         return num;
     }
 };
+ 
+// Another class
 class Two {
+ 
     // Public method and the object
     // of the previous class
 public:
@@ -32,11 +43,14 @@ public:
              << O.get();
     }
 };
+ 
+// Driver code
 int main()
 {
     // Creating the object of
     // class Two
     Two T;
+ 
     // Perform some operation using
     // the object of One in this class
     T.O.set(100);
@@ -44,5 +58,5 @@ int main()
 }
 Output: 
 Number = 100
-
+```
 > Source : https://www.geeksforgeeks.org/introduction-to-complex-objects-and-composition/
